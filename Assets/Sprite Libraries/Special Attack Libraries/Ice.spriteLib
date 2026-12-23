@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Main
+    m_Hash: 521822810
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: SpriteSheet_8
+      m_Hash: 217046239
+      m_Sprite: {fileID: 3268291272173498899, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3268291272173498899, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    - m_Name: SpriteSheet_7
+      m_Hash: 475054414
+      m_Sprite: {fileID: -5363065952758521716, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5363065952758521716, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    - m_Name: SpriteSheet_6
+      m_Hash: 727183832
+      m_Sprite: {fileID: 3589957044482078305, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3589957044482078305, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    - m_Name: SpriteSheet_5
+      m_Hash: 845062242
+      m_Sprite: {fileID: -3641204939447524568, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3641204939447524568, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    - m_Name: SpriteSheet_4
+      m_Hash: 89755892
+      m_Sprite: {fileID: -6369657842099853701, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6369657842099853701, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    - m_Name: SpriteSheet_2
+      m_Hash: 742012353
+      m_Sprite: {fileID: -2229102251445658067, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2229102251445658067, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    - m_Name: SpriteSheet_3
+      m_Hash: 456983895
+      m_Sprite: {fileID: -3310145043188991732, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3310145043188991732, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    - m_Name: SpriteSheet_1
+      m_Hash: 892560507
+      m_Sprite: {fileID: 3426724108398183344, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3426724108398183344, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    - m_Name: SpriteSheet_0
+      m_Hash: 36984045
+      m_Sprite: {fileID: -1940553905803835514, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1940553905803835514, guid: d49aa24dd0f5043c099f7c3c7a514794, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 9
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639332127113552980
+  m_Version: 1

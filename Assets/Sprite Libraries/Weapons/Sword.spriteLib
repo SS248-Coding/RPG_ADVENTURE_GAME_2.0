@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Main
+    m_Hash: 521822810
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Axe_0
+      m_Hash: 417101419
+      m_Sprite: {fileID: 4089796923838250065, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4089796923838250065, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_1
+      m_Hash: 802899709
+      m_Sprite: {fileID: 940390899133887353, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 940390899133887353, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_2
+      m_Hash: 919738183
+      m_Sprite: {fileID: -560517560854914654, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -560517560854914654, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_3
+      m_Hash: 30746577
+      m_Sprite: {fileID: 1424614416183202034, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1424614416183202034, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_4
+      m_Hash: 531739250
+      m_Sprite: {fileID: 3550830596042469095, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3550830596042469095, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_5
+      m_Hash: 683049700
+      m_Sprite: {fileID: 5378010712639394290, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5378010712639394290, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_6
+      m_Hash: 834655070
+      m_Sprite: {fileID: 3613552584520620102, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3613552584520620102, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_7
+      m_Hash: 112780232
+      m_Sprite: {fileID: 8389187388950197103, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 8389187388950197103, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_8
+      m_Hash: 369622617
+      m_Sprite: {fileID: 8487818172101529321, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 8487818172101529321, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_9
+      m_Hash: 553701071
+      m_Sprite: {fileID: -2964828583352682525, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2964828583352682525, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_10
+      m_Hash: 939035334
+      m_Sprite: {fileID: -4824837366294898142, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4824837366294898142, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_11
+      m_Hash: 16759376
+      m_Sprite: {fileID: -4263051493886494840, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4263051493886494840, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_12
+      m_Hash: 435612650
+      m_Sprite: {fileID: 989460265863589804, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 989460265863589804, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_13
+      m_Hash: 787602300
+      m_Sprite: {fileID: -7993399558584978504, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7993399558584978504, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_14
+      m_Hash: 815091423
+      m_Sprite: {fileID: 3594895381814530111, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3594895381814530111, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    - m_Name: Axe_15
+      m_Hash: 127041097
+      m_Sprite: {fileID: 5894099367378329138, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5894099367378329138, guid: f0c2c2f57f77f4642a3e9efebfb806d8, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 16
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639333650081303660
+  m_Version: 1

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ff9370c31121495cb2944f6b39c5662, type: 3}
+  m_Name: Inspector Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Inspector
+  npcPortrait: {fileID: 21300000, guid: 7dff731f6bd81414da4cd91a18c0e587, type: 3}
+  dialogueLines:
+  - Seen anything suspicious boy?
+  - Well keep a look out will ya...
+  autoProgressLines: 0000y
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 2335ae106bf684825845361039c90bd0, type: 3}
+  voicePitch: 0.5
